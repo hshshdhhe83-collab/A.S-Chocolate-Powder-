@@ -1,0 +1,6 @@
+{
+  "name": "A.S Chocolate Powder RCB",
+  "description": "Premium e-commerce store for A.S Chocolate Powder RCB, offering luxury chocolate powders with instant ordering, order tracking, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
